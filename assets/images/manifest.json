@@ -1,0 +1,421 @@
+{
+  "characters": {
+    "player": {
+      "idle": {
+        "file": "char_player_idle.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "walk": {
+        "file": "char_player_walk.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "fire": {
+        "file": "char_player_fire.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "hit": {
+        "file": "char_player_hit.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "sprint": {
+        "file": "char_player_sprint.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "aim": {
+        "file": "char_player_aim.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "reload": {
+        "file": "char_player_reload.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "gear": {
+        "file": "char_player_gear.png",
+        "frames": 6,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "ragdoll": {
+        "file": "char_player_ragdoll.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "down": {
+        "file": "char_player_down.png",
+        "frames": 2,
+        "cols": 2,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "victory": {
+        "file": "char_player_victory.png",
+        "frames": 6,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      }
+    },
+    "rifleman": {
+      "idle": {
+        "file": "char_rifleman_idle.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "walk": {
+        "file": "char_rifleman_walk.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "fire": {
+        "file": "char_rifleman_fire.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "hit": {
+        "file": "char_rifleman_hit.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "sprint": {
+        "file": "char_rifleman_sprint.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "attack": {
+        "file": "char_rifleman_attack.png",
+        "frames": 6,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "ragdoll": {
+        "file": "char_rifleman_ragdoll.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "down": {
+        "file": "char_rifleman_down.png",
+        "frames": 2,
+        "cols": 2,
+        "cell": [
+          256,
+          384
+        ]
+      }
+    },
+    "rusher": {
+      "idle": {
+        "file": "char_rusher_idle.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "walk": {
+        "file": "char_rusher_walk.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "fire": {
+        "file": "char_rusher_fire.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "hit": {
+        "file": "char_rusher_hit.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "sprint": {
+        "file": "char_rusher_sprint.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "attack": {
+        "file": "char_rusher_attack.png",
+        "frames": 6,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "ragdoll": {
+        "file": "char_rusher_ragdoll.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "down": {
+        "file": "char_rusher_down.png",
+        "frames": 2,
+        "cols": 2,
+        "cell": [
+          256,
+          384
+        ]
+      }
+    },
+    "heavy": {
+      "idle": {
+        "file": "char_heavy_idle.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "walk": {
+        "file": "char_heavy_walk.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "fire": {
+        "file": "char_heavy_fire.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "hit": {
+        "file": "char_heavy_hit.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "sprint": {
+        "file": "char_heavy_sprint.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "attack": {
+        "file": "char_heavy_attack.png",
+        "frames": 6,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "ragdoll": {
+        "file": "char_heavy_ragdoll.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "down": {
+        "file": "char_heavy_down.png",
+        "frames": 2,
+        "cols": 2,
+        "cell": [
+          256,
+          384
+        ]
+      }
+    },
+    "grenadier": {
+      "idle": {
+        "file": "char_grenadier_idle.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "walk": {
+        "file": "char_grenadier_walk.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "fire": {
+        "file": "char_grenadier_fire.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "hit": {
+        "file": "char_grenadier_hit.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "sprint": {
+        "file": "char_grenadier_sprint.png",
+        "frames": 8,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "attack": {
+        "file": "char_grenadier_attack.png",
+        "frames": 6,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "ragdoll": {
+        "file": "char_grenadier_ragdoll.png",
+        "frames": 4,
+        "cols": 4,
+        "cell": [
+          256,
+          384
+        ]
+      },
+      "down": {
+        "file": "char_grenadier_down.png",
+        "frames": 2,
+        "cols": 2,
+        "cell": [
+          256,
+          384
+        ]
+      }
+    }
+  },
+  "themes": [
+    "desert",
+    "ruins",
+    "tundra",
+    "industrial",
+    "woodline",
+    "night"
+  ],
+  "enemies": [
+    "rifleman",
+    "rusher",
+    "heavy",
+    "grenadier"
+  ],
+  "bosses": [
+    "apc",
+    "helicopter",
+    "tank",
+    "fortress"
+  ]
+}

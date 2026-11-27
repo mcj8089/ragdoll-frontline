@@ -1,0 +1,23 @@
+Ragdoll Frontline — Game Info (English)
+======================================
+
+Title:
+Ragdoll Frontline — Free 3D Ragdoll Battlefield Shooter
+
+Category:
+Shooting (War · Physics · Wave Survival / Defense · 3D Third-person · Single-player)
+
+TAGS:
+Ragdoll frontline, ragdoll game, ragdoll physics game, free shooter game, browser shooter, 3d war game, wave defense game, battlefield game, soldier game, third person shooter online, turret defense shooter, military game browser, three.js game, online war game, no download games, free shooting games, physics shooter, wave survival shooter, html5 game, pipy games
+
+Short Description:
+Ragdoll Frontline is a free browser-based 3D third-person battlefield defense shooter. You're a lone soldier holding the line across 16 realistic battlefields — desert highways, old-town ruins, frozen outposts, steel yards and black-rain nights — against wave after wave of enemy infantry. Every kill tumbles into full ragdoll physics: shotgun blasts and grenades launch bodies through the air. Every fourth operation brings a boss war vehicle, and between waves you spend requisition points on weapons, gadgets and permanent upgrades. No download, no install, no login.
+
+How to Play:
+It's a tight over-the-shoulder defensive loop. Move with WASD, sprint with Shift, aim with the mouse and fire with LMB; right-click to aim down sights, R to reload, and 1–5 to swap between your five weapons. Your gadgets live on the action keys: Q deploys a sentry turret, E plants an anti-personnel mine, F hits a combat stim and G doses the rage serum. Esc pauses. Pick an operation, hold the line through escalating enemy waves, meet the boss on every fourth stage and bank your requisition points.
+
+Sixteen operations throw escalating waves at you — riflemen, assaulters, juggernauts and grenadiers — and every fourth brings a boss war vehicle to the field: the Wolf Hunter APC, the Vulture Gunship, the Iron Hammer heavy tank and, on the final operation, the Tyrant Command Fortress. Each boss flips into a phase-2 rage mode at half health, so the last stretch is always the hot one.
+
+Between waves, spend requisition points in the shop. Buy five weapons — assault rifle, combat shotgun, minigun, grenade launcher and flamethrower — and four tactical gadgets: combat stim, sentry turret, anti-personnel mine and rage serum. Pour points into four permanent upgrade tracks — damage, fire rate, armor and fitness — so every frontline you hold makes the next one a little more survivable.
+
+The star of the show is the physics: true ragdoll on every kill, with bodies tumbling, rolling and flying clear of the ground from explosions. The world is dressed for war — burnt-out cars, motorcycles and trucks, sandbags, hedgehogs and shipping containers — under a full weather system of sandstorms, snow, rain and overcast. Enter your callsign and throw your glory at a friend across six social platforms. Runs offline from a single folder.
